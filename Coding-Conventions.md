@@ -2,72 +2,72 @@
 
 Clean code is something that takes slightly more effort in the present, but saves vast amounts of time in the future. Clean code needs to be maintained to create beautiful code.
 
-## General Conventions
+## `General Conventions`
 
-There is no official Java convention, so when in doubt, follow the [Google Style Guide](https://google.github.io/styleguide/javaguide.html).
-Class names should follow PascalCase
-Variable names should be descriptive, with no room left for guessing. Long, descriptive names like leftArmMotor are better than short names like motor1.
-In the Commands folder, there should be a folder specifically for autonomous.
-Long lines of code should be broken up into multiple shorter lines.
-Do not have too many Smartdashboard or Shuffleboard messages being updated at once as this is known to slow down the robot significantly.
-If a number is unknown, use 0-9 as a placeholder.
-Add whitespace (blank lines) between chunks of code, e.g.
+* There is no official Java convention, so when in doubt, follow the [Google Style Guide](https://google.github.io/styleguide/javaguide.html).
+* Class names should follow PascalCase
+* Variable names should be descriptive, with no room left for guessing. Long, descriptive names like `leftArmMotor` are better than short names like `motor1`.
+* In the `commands` folder, there should be a folder specifically for autonomous.
+* Long lines of code should be broken up into multiple shorter lines.
+* Do not have too many Smartdashboard or Shuffleboard messages being updated at once as this is known to slow down the robot significantly.
+* If a number is unknown, use 0-9 as a placeholder.
+* Add whitespace (blank lines) between chunks of code, e.g.
 
 ![General img](https://github.com/TitaniumTigers4829/4829-docs/assets/98932677/2fdb6d12-7de3-4ef8-88ce-0c8a13bb2378)
 
 
-## Comments
+## `Comments`
 
-Comment your code! They will be a huge help to someone trying to understand your code in the future.
-Comments should be used to set a description of the function/subsystem you are defining.
-If a variable needs a comment to describe its purpose, that means you need to make the variable name more descriptive.
-To preserve code if something is changed, you can comment out the old code, but try to avoid keeping deprecated code commented out “just in case” you still need it.
-Docstrings should be used to describe what a class or method does. They should be used for every class and almost every method excluding extremely simple ones like getters and setters. For methods, they should include information about the parameters and what is returned. 
-To make one, on the line above a class or method, type ”/**”, press enter, and it should automatically create a docstring. Here is an example of what a proper docstring should look like:
+* Comment your code! They will be a huge help to someone trying to understand your code in the future.
+* Comments should be used to set a description of the function/subsystem you are defining.
+* If a variable needs a comment to describe its purpose, that means you need to make the variable name more descriptive.
+* To preserve code if something is changed, you can comment out the old code, but try to avoid keeping deprecated code commented out “just in case” you still need it.
+* Docstrings should be used to describe what a class or method does. They should be used for every class and almost every method excluding extremely simple ones like getters and setters. For methods, they should include information about the parameters and what is returned. 
+* To make one, on the line above a class or method, type ”/**”, press enter, and it should automatically create a docstring. Here is an example of what a proper docstring should look like:
 
 ![Comments img](https://github.com/TitaniumTigers4829/4829-docs/assets/98932677/2d50c537-e42a-4b91-8e29-62bffada8cf6)
 
-## Constants
+## `Constants`
 
-* A separate class should be made for each subsystem following the name of <Subsystem>Constants, e.g. DriveConstants for the Drive Subsystem.
+* A separate class should be made for each subsystem following the name of `<Subsystem>Constants`, e.g. `DriveConstants `for the Drive Subsystem.
 * Variables the constants file should be named in UPPERCASE_SNAKECASE
 * Every variable in the constants file should be declared as public static final
 
 
-## Commands
+## `Commands`
 
 * Unnecessary/unneeded commands should be deleted.
-* In commands, when using subsystems, name the class’ local copy of the subsystem <subsystem>Subsystem, e.g. driveSubsystem for the Drive Subsystem. Avoid adding the m_ before names as we don’t do that. Consistency is key.
-* Try to make the isFinished method readable and clearly document what is happening in it
+* In commands, when using subsystems, name the class’ local copy of the subsystem `<subsystem>Subsystem`, e.g. `driveSubsystem` for the Drive Subsystem. Avoid adding the m_ before names as we don’t do that. Consistency is key.
+* Try to make the `isFinished` method readable and clearly document what is happening in it
 * Try to avoid using Instant Commands (unless you are testing) as they decrease readability and if they are needed should be a method present in the subsystem.
 * In the 2022 Loopy code, a mess of chained commands were used for the drive command, don’t do this:
 
 ![Commands img](https://github.com/TitaniumTigers4829/4829-docs/assets/98932677/23a8b1eb-c8e8-4f97-aecf-8e79e7f083a3)
 
 
-## Subsystems
+## `Subsystems`
 
 * A subsystem class should be made for each section of the robot that completes a coherent/meaningful task; a subsystem class should group together multiple parts that work together to accomplish something.
 * When there are multiple methods for controlling one part, group them together.
-* Do not create more than one copy of a subsystem. The only copy of the subsystem should be created in RobotContainer.java, then passed into every command it is used in.
+* Do not create more than one copy of a subsystem. The only copy of the subsystem should be created in `RobotContainer.java`, then passed into every command it is used in.
 * If there are two corresponding parts, (one of them is the left part, the other is the right part) group the methods for those parts in left-right pairs rather than grouping all of the left parts together, and all of the right parts together.
 
 ![Subsystems img](https://github.com/TitaniumTigers4829/4829-docs/assets/98932677/8d0ee6d5-70bd-4ca8-9bd8-6a67b5cd94be)
 
-## Robot Container
+## `Robot Container`
 
-Group button bindings that control the same subsystem.
-Delete excess comments. Over time they really build up and make navigating the code a nightmare.
-Buttons should be created as variables in a group at the top of configureButtonBindings(), and then configured with methods such as .whenPressed() at the bottom. Do not do both of these in one line. E.g.
+* Group button bindings that control the same subsystem.
+* Delete excess comments. Over time they really build up and make navigating the code a nightmare.
+* Buttons should be created as variables in a group at the top of `configureButtonBindings()`, and then configured with methods such as `.whenPressed()` at the bottom. Do not do both of these in one line. E.g.
 
 ![Robot container img](https://github.com/TitaniumTigers4829/4829-docs/assets/98932677/7abcf376-a736-4f90-b242-2085388ba77c)
 
-Buttons should be named in ALL CAPS and snake_case, e.g. BUTTON, or BUTTON_1.
+* Buttons should be named in ALL CAPS and snake_case, e.g. `BUTTON`, or `BUTTON_1`.
 
 
 
 ## Additional
 
-Try to keep our Github organization clean as it is what other programmers will be looking at.
-The name of the repository for the current season’s robot code should be <robot name>-robot-code-<year>, e.g. loopy-robot-code-2022.
-Try not to make unnecessary, extra repositories (e.g. AutoClimb-testing). Instead, create a new branch and work on your code there. It is easier to work as a team if all of the code for the robot is in one repository.
+* Try to keep our Github organization clean as it is what other programmers will be looking at.
+* The name of the repository for the current season’s robot code should be <robot name>-robot-code-<year>, e.g. loopy-robot-code-2022.
+* Try not to make unnecessary, extra repositories (e.g. AutoClimb-testing). Instead, create a new branch and work on your code there. It is easier to work as a team if all of the code for the robot is in one repository.
