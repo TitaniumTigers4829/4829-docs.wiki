@@ -3,7 +3,7 @@
 
 ## for the offseason bobot
 
-**IO** - interface used by the \<Mechanism>IO\<Hardware/Sim> class for input AutoLogging.
+**IO** - interface used by the `<Mechanism>IO<Hardware/Sim>` class for input AutoLogging.
 
 **Hardware** - generally deals with configs (PID, soft limits, signals and stuff).
 
