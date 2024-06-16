@@ -55,7 +55,7 @@ Clean code is something that takes slightly more effort in the present, but save
 
 ![Subsystems img](https://github.com/TitaniumTigers4829/4829-docs/assets/98932677/8d0ee6d5-70bd-4ca8-9bd8-6a67b5cd94be)
 
-## `Robot Container`
+## Robot Container
 
 * Group button bindings that control the same subsystem.
 * Delete **excess comments**. Over time they really build up and make navigating the code a nightmare.
