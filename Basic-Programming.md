@@ -1,11 +1,13 @@
 # General Programming stuff
+**By Jack, Ryan, and Ishan**
+
 * [Link](https://docs.wpilib.org/en/stable/index.html) to WPILib docs
   * [Link](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/3rd-party-libraries.html) to how to install libraries on WPILib VS code
 * [Link](https://v6.docs.ctr-electronics.com/en/stable/) to CTRE docs
 
-Solenoids:
+**Solenoids:**
 
-* Class: DoubleSolenoid
+* Class: `DoubleSolenoid`
   * Import:&#x20;
     * `import edu.wpi.first.wpilibj.DoubleSolenoid;`
   * Initialization:
@@ -17,13 +19,13 @@ Solenoids:
       * `solenoid.set(DoubleSolenoid.Value.kReverse);`
 
 
-Motors:
+**Motors**:
 
-* Classes:  TalonFX, WPI\_TalonSRX
+* Classes:  `TalonFX`, `WPI_TalonSRX`
   * Mechanical-speak: Falcon/Falcon 500
-  * Programming speak: TalonFX
+  * Programming speak: `TalonFX`
   * Mechanical-speak: Any other CTRE motor type (it will be connected to a talon SRX controller)
-  * Programming speak: WPI\_TalonSRX
+  * Programming speak: `WPI_TalonSRX`
 * Imports:
   * `import com.ctre.phoenix6.hardware.TalonFX;`
   * `import com.ctre.phoenix.motorcontrol.can.WPI_TalonSRX;`
@@ -45,11 +47,11 @@ Motors:
   * &#x20;`motorFX.set(ControlMode.MotionMagic, motorPosFX);`&#x20;
   * &#x20;`int motorPosSRX = (int) ((2048 / 360) * degree);`
   * &#x20;`motorSRX.set(ControlMode.MotionMagic, motorPosSRX);}`
-  * The TalonFX and TalonSRX motor encoders record data **2048** **units per revolution**. The function `.getSelectedSensorPosition()` will return the encoder’s position since it was last reset. The encoder is not constrained to **0-2048**.
-    * We don't need to think about this anymore, since with phoenix v6, CTRE units changed to pure rotations as opposed to the # of pulses per full revolution.\
+  * The `TalonFX` and `TalonSRX `motor encoders record data **2048** **units per revolution**. The function `.getSelectedSensorPosition()` will return the encoder’s position since it was last reset. The encoder is not constrained to **0-2048**.
+    * We don't need to think about this anymore, since with phoenix v6, CTRE units changed to pure rotations as opposed to the # of pulses per full revolution. This is true unless we use a motor controller that requires Phoenix v5 (i.e. a `(WPI_)TalonSRX`).
 
 
-[Limelight](https://docs.limelightvision.io/en/latest/networktables\_api.html) --Needs to be updated
+[**Limelight**](https://docs.limelightvision.io/en/latest/networktables\_api.html) --Needs to be updated
 
 * Class:&#x20;
   * NetworkTableInstance to get the table with data
