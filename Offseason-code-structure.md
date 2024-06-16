@@ -1,43 +1,44 @@
 # 2024 Offseason
+**By Ishan**
 
-## for the bobot
+## for the offseason bobot
 
-IO - interface used by the \<Mechanism>IO\<Hardware/Sim> class for input AutoLogging.
+**IO** - interface used by the \<Mechanism>IO\<Hardware/Sim> class for input AutoLogging.
 
-Hardware - generally deals with configs (PID, soft limits, signals and stuff).
+**Hardware** - generally deals with configs (PID, soft limits, signals and stuff).
 
-Sim - class used by the physics sim when simulating robot code, useful for testing if code conceptually works.
+**Sim** - class used by the physics sim when simulating robot code, useful for testing if code conceptually works.
 
-Subsystem - create functions for running the mechanism, used in commands.\
+**Subsystem** - create functions for running the mechanism, used in commands.
 
 
-* Flywheel
+* **Flywheel**
   * Main Subsystem
   * IO
     * Hardware&#x20;
     * Sim
-* Elevator
+* **Elevator**
   * Main Subsystem
   * IO
     * Hardware&#x20;
     * Sim
-* Pivot
+* **Pivot**
   * Main Subsystem
   * IO
     * Hardware
     * Sim
-* Intake
+* **Intake**
   * Main Subsystem
   * IO
     * Hardware
     * Sim
-* Vision
+* **Vision**
   * Main Subsystem
   * IO
     * Hardware
     * Sim (photon)
-* Swerve
-  * Main Drive (Combines module & gyro info)
+* **Swerve**
+  * Main Drive Subsytem (Combines module & gyro info)
   * GyroIO:
     * Hardware (NavX)
     * Sim
