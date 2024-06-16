@@ -1,5 +1,5 @@
 # Coding Conventions
-By Jack, Ryan and Ishan
+**By Jack, Ryan, and Ishan**
 
 Clean code is something that takes slightly more effort in the present, but saves vast amounts of time in the future. Clean code needs to be maintained to create beautiful code.
 
