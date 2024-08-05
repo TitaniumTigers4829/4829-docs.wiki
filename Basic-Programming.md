@@ -53,9 +53,8 @@
 
 [**Limelight**](https://docs.limelightvision.io/en/latest/networktables\_api.html) --Needs to be updated
 
-* Class:&#x20;
-  * NetworkTableInstance to get the table with data
-  * NetworkTableEntry to get the individual data bits
+* **Uses LimelightHelpers**:
+  * To 
 * Imports:
   * `import edu.wpi.first.networktables.NetworkTableEntry;`
   * `import edu.wpi.first.networktables.NetworkTableInstance;`
