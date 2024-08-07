@@ -3,6 +3,8 @@
 
 Clean code is something that takes slightly more effort in the present, but saves vast amounts of time in the future. Clean code needs to be maintained to create beautiful code.
 
+On our team we use tools like spotless within our Continuous Integration system to maintain clean code.
+
 ## General Conventions
 
 * There is no official Java convention, so when in doubt, follow the [Google Style Guide](https://google.github.io/styleguide/javaguide.html).
