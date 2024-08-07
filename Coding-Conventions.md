@@ -3,7 +3,7 @@
 
 Clean code is something that takes slightly more effort in the present, but saves vast amounts of time in the future. Clean code needs to be maintained to create beautiful code.
 
-On our team we use tools like spotless within our Continuous Integration system to maintain clean code.
+On our team we use tools like spotless within our [Continuous Integration](https://github.com/TitaniumTigers4829/4829-docs/wiki/Continuous-Integration) system to maintain clean code.
 
 ## General Conventions
 
