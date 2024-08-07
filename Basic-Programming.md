@@ -3,6 +3,7 @@
 
 * [Link](https://docs.wpilib.org/en/stable/index.html) to WPILib docs
   * [Link](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/3rd-party-libraries.html) to how to install libraries on WPILib VS code
+  *  PID: [more in-depth link](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/controllers/pidcontroller.html)
 * [Link](https://v6.docs.ctr-electronics.com/en/stable/) to CTRE docs
 
 **Solenoids:**
@@ -51,21 +52,13 @@
     * We don't need to think about this anymore, since with phoenix v6, CTRE units changed to pure rotations as opposed to the # of pulses per full revolution. This is true unless we use a motor controller that requires Phoenix v5 (i.e. a `(WPI_)TalonSRX`).
 
 
-[**Limelight**](https://docs.limelightvision.io/en/latest/networktables\_api.html) --Needs to be updated
+[**Limelight**](https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary)
 
 * **Uses LimelightHelpers**:
-  * To 
+  * To access network tables data easily from the limelight's json file
 * Imports:
-  * `import edu.wpi.first.networktables.NetworkTableEntry;`
-  * `import edu.wpi.first.networktables.NetworkTableInstance;`
-* Initialization:
-  * `NetworkTableInstance limelight = NetworkTableInstance.getDefault().getTable("limelight").getInstance(); // gets the table with limelight values`
-  * `NetworkTableEntry targetX = limelight.getEntry("tx"); // target x position, like a coordinate plane with (0, 0) at the center of the frame`
-*   Usage:
+  * Copy the LimelightHelpers File from the limelight page.
+* Usage:
+  * Pose Estimation example from LimelightHelpers [docs](https://docs.limelightvision.io/docs/docs-limelight/apis/limelight-lib).
+![image](https://github.com/user-attachments/assets/91cc3c64-183f-4f88-841f-3a5a73753eff)
 
-    * `public double getTargetX() {`
-    * &#x20;`return targetX.getDouble(0.0); // parameter is the value to be returned if there is no target`
-    * &#x20;`// tV can also be used to get if there are valid targets in the frame`
-    * `}`
-
-    PID: [more in-depth link](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/controllers/pidcontroller.html)
